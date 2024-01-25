@@ -6,11 +6,11 @@ The following steps have been agreed on how to handle incoming PRs
 * check in the body of the PR whether all automated checks have been passed, if not --> communicate to PR owner, if necessary contact DEV team for help
 * if it is decided that the PRs functionality is a desired enhancement of Boost Union and all checks have been passed, change issue status to "ready for test" 
 
-**Team Testing **
+**Team Testing**
 * functional testing (issue status: in progress testing)
 * if there are issues with the PRs functionality --> documentation and communication to PR owner, set status of issue to "In progress DEV"
 * if Team Testing has no issues, hand over to Team Peer Review set issue status: "Ready for Peer Review"
 
-**Team Peer Review **
+**Team Peer Review**
 * check the [page](https://github.com/moodle-an-hochschulen/moodle-plugin-maintaining/wiki/Check-list-for-peer-reviewing-patches-and-pull-requests)
 * hand over to Team Documentation if documentation is necessary
