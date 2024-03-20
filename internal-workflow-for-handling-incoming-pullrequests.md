@@ -12,5 +12,5 @@ The following steps have been agreed on how to handle incoming PRs
 * if Team Testing has no issues, hand over to Team Peer Review set issue status: "Ready for Peer Review"
 
 **Team Peer Review**
-* check this [page](https://github.com/moodle-an-hochschulen/moodle-plugin-maintaining/wiki/Check-list-for-peer-reviewing-patches-and-pull-requests)
+* Team Peer Review has documented the review process on a [separate wiki page](https://github.com/moodle-an-hochschulen/moodle-plugin-maintaining/wiki/Check-list-for-peer-reviewing-patches-and-pull-requests)
 * hand over to Team Documentation if documentation is necessary
