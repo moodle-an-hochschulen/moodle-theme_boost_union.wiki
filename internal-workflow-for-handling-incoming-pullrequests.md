@@ -12,7 +12,14 @@ The following steps have been agreed on how to handle incoming PRs
 * if Team Testing has no issues, hand over to Team Peer Review and set the issue status to: "Ready for Peer Review"
 
 **Team Peer Review**
-* Team Peer Review has documented the review process on a [separate wiki page](https://github.com/moodle-an-hochschulen/moodle-plugin-maintaining/wiki/Check-list-for-peer-reviewing-patches-and-pull-requests)
+* At the beginning of the peer review
+-> Add yourself as peer reviewer to the PR
+-> (optionally) add a comment to the PR, informing the PR creator with some words of gratitude that you will be doing the review now.
+* Team Peer Review has documented a plugin-independent separate checklist [on a separate wiki page](https://github.com/moodle-an-hochschulen/moodle-plugin-maintaining/wiki/Check-list-for-peer-reviewing-patches-and-pull-requests). Check the PR against the checklist and post the checklist as comment in the PR.
+* Choose the right merge mode:
+-> "Squash and merge" should be used by default
+-> "Create a merge commit" should be used if you really want to keep the individual commits of the PR, for example if you added your own changes in a "Review changes" commit to the PR.
+* After you have merged the PR, delete the PR branch - but only if the branch is without the Boost Union repo, we do not want to delete branches from forks from PR creators.
 * As soon as the PR is merged, schedule the backport and set the issue status to: "Ready for Backport"
 * As soon as the PR is backported, add testing instructions to the PR for the release test:
 ```
